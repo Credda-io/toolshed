@@ -100,6 +100,14 @@ jobs:
             repository: Kludex/python-multipart
             ref: c83e6da1a3a6ed002ebb22138baa1664134d540c # 0.0.7
             expect: clean
+          - name: word-wrap 1.2.3 (CVE-2023-26115, quadratic regex)
+            repository: jonschlinkert/word-wrap
+            ref: 41827b12956663771170819f65fe1af4a2f5ebcb # 1.2.3
+            expect: found
+          - name: word-wrap 1.2.4 (fixed)
+            repository: jonschlinkert/word-wrap
+            ref: f64b188c7261d26b99e1e2075d6b12f21798e83a # 1.2.4
+            expect: clean
     name: ${{ matrix.name }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
