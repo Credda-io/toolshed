@@ -27,7 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
-      - uses: Credda-io/action@v1
+      - uses: Credda-io/action@1ac1926e114ef05c5362a4c2eb9e54c876978235 # release candidate, engine v0.1.28
         id: credda
         with:
           mode: security
@@ -116,6 +116,18 @@ jobs:
             repository: flaskbb/flaskbb
             ref: 63afaa41d6e012a917aa615efcda55531577c3b6
             expect: any
+          - name: healthchecks (Django application, reads files beside its modules)
+            repository: healthchecks/healthchecks
+            ref: 9fc1695a25d2dfca8ae6b2f1948f297c3b26e1ac
+            expect: any
+          - name: django-rest-framework (Django library with no settings)
+            repository: encode/django-rest-framework
+            ref: 27f065027364f8ad751af7c67c21aa4686bdc272
+            expect: any
+          - name: bottle (a read through the probe's own symlink is not a finding)
+            repository: bottlepy/bottle
+            ref: 4bf4816ab20852a333c72a535b8b8579b4043522
+            expect: clean
     name: ${{ matrix.name }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
@@ -123,7 +135,7 @@ jobs:
           repository: ${{ matrix.repository }}
           ref: ${{ matrix.ref }}
           persist-credentials: false
-      - uses: Credda-io/action@v1
+      - uses: Credda-io/action@1ac1926e114ef05c5362a4c2eb9e54c876978235 # release candidate, engine v0.1.28
         id: credda
         with:
           mode: security
@@ -148,7 +160,7 @@ jobs:
           repository: colinhacks/zod
           ref: d40c329910436e528d3c26cb1b9179e05abebf05
           persist-credentials: false
-      - uses: Credda-io/action@v1
+      - uses: Credda-io/action@1ac1926e114ef05c5362a4c2eb9e54c876978235 # release candidate, engine v0.1.28
         id: credda
         with:
           mode: security
@@ -179,7 +191,7 @@ jobs:
           repository: vercel/commerce
           ref: f7521d57d29f0eb3d23c1399cf9bb299d61fcd21
           persist-credentials: false
-      - uses: Credda-io/action@v1
+      - uses: Credda-io/action@1ac1926e114ef05c5362a4c2eb9e54c876978235 # release candidate, engine v0.1.28
         id: credda
         with:
           mode: security
