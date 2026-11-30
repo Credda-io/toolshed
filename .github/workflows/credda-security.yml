@@ -27,7 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
-      - uses: Credda-io/action@v1
+      - uses: Credda-io/action@39c121cdd4af8e37b8244d252125ec7632f940bb # release candidate, engine v0.1.25
         id: credda
         with:
           mode: security
@@ -108,6 +108,14 @@ jobs:
             repository: jonschlinkert/word-wrap
             ref: f64b188c7261d26b99e1e2075d6b12f21798e83a # 1.2.4
             expect: clean
+          - name: jinja2 3.1.6 (template-source proofs, candidate only)
+            repository: pallets/jinja
+            ref: 15206881c006c79667fe5154fe80c01c65410679 # 3.1.6
+            expect: any
+          - name: flaskbb (Python application, candidate only)
+            repository: flaskbb/flaskbb
+            ref: 63afaa41d6e012a917aa615efcda55531577c3b6
+            expect: any
     name: ${{ matrix.name }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
@@ -115,7 +123,7 @@ jobs:
           repository: ${{ matrix.repository }}
           ref: ${{ matrix.ref }}
           persist-credentials: false
-      - uses: Credda-io/action@v1
+      - uses: Credda-io/action@39c121cdd4af8e37b8244d252125ec7632f940bb # release candidate, engine v0.1.25
         id: credda
         with:
           mode: security
@@ -140,7 +148,7 @@ jobs:
           repository: colinhacks/zod
           ref: d40c329910436e528d3c26cb1b9179e05abebf05
           persist-credentials: false
-      - uses: Credda-io/action@v1
+      - uses: Credda-io/action@39c121cdd4af8e37b8244d252125ec7632f940bb # release candidate, engine v0.1.25
         id: credda
         with:
           mode: security
@@ -171,7 +179,7 @@ jobs:
           repository: vercel/commerce
           ref: f7521d57d29f0eb3d23c1399cf9bb299d61fcd21
           persist-credentials: false
-      - uses: Credda-io/action@v1
+      - uses: Credda-io/action@39c121cdd4af8e37b8244d252125ec7632f940bb # release candidate, engine v0.1.25
         id: credda
         with:
           mode: security
