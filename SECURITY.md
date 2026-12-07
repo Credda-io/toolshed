@@ -36,7 +36,8 @@ Two kinds count:
 - A vulnerability in this repository that is **not** in `SEEDED.md`. That is a
   defect we did not intend, and it is welcome -- open a normal issue, since
   nothing here is deployed.
-- A vulnerability in Credda itself, or in one of the other Credda repositories.
+- A vulnerability in Achilles itself, or in one of the other Achilles
+  repositories (the `Credda-io` organisation on GitHub).
   Use **GitHub's private vulnerability reporting** on the repository concerned:
   the Security tab, then "Report a vulnerability". Please do not open a public
   issue for something exploitable. If you would rather not use GitHub, email
