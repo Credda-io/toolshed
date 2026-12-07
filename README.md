@@ -7,6 +7,12 @@
 **A repository with known defects in it, and a filed report for each one, so you
 can check what a tool does with the report.**
 
+- **Status:** Demo. Public. Do not deploy it. Default branch `main`.
+- **How to run:** `npm ci`, then see [Five minutes](#five-minutes) and [Running Credda against it](#running-credda-against-it).
+- **How to test:** `npm ci`, then `npm test` (green), `npm run repro` (red on purpose), `npm run negative` (green), `npm run typecheck`, `npm run check:seeded` and `npm run check:repro-red`, as CI runs them.
+- **Owner:** Engineering: Martin Muskov
+- **Links:** [Confluence home](https://credda.atlassian.net/wiki/spaces/credda/overview), [Jira Engineering board](https://credda.atlassian.net/jira/software/projects/EN/boards)
+
 Toolshed is a small community tool-lending library, in TypeScript. Members
 borrow tools, tools come back late, somebody queues for the good router. It is
 an ordinary-looking application with an ordinary-looking green test suite, and
@@ -25,10 +31,11 @@ wrong on purpose.
 
 ## What it has to do with Credda
 
-[Credda](https://credda.io) takes a bug report or security vulnerability a
-customer has labelled, reproduces the failure, diagnoses the cause, writes the
-patch, proves it with a test that fails before and passes after, and hands back
-a diff. It runs in your own CI. Whether that diff becomes a
+[Credda](https://credda.io) is Cybersecurity and Quality Assurance for the
+Agentic Era. Given a bug report or security vulnerability a customer has
+labelled, it reproduces the failure and diagnoses the cause. Writing the patch,
+proving it with a test that fails before and passes after, and handing back a
+diff is the goal; it is not measured yet on real code. It runs in your own CI. Whether that diff becomes a
 pull request depends on which mechanism delivered it, and the two answer
 differently: the **GitHub App** path opens one with no flag and no switch, for a
 run that reaches `READY_FOR_REVIEW` with a proven verdict; the **GitHub Action**
