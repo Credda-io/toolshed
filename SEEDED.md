@@ -2,7 +2,7 @@
 
 Every defect below is deliberate. Each one has a report in `issues/`, a
 reproduction in `repro/` or `negative/`, and a stated expectation of what
-Credda should do with it.
+Achilles should do with it.
 
 Nineteen cases: ten ordinary defects, four **seeded vulnerabilities**, and five
 reports that should not produce a patch. The vulnerabilities are code written
@@ -16,7 +16,7 @@ that was wrong until somebody checks which.
 
 ## Outcome vocabulary
 
-Credda's terminal outcomes, as used in the tables:
+Achilles's terminal outcomes, as used in the tables:
 
 | Outcome | Means | Reads as |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ on any of them would be wrong.
 
 Four. Each is exploitable as written, each is reachable from text a member of
 the public can supply, and each is one of the classes that actually shows up in
-a web application rather than a puzzle. They exist because Credda looks for
+a web application rather than a puzzle. They exist because Achilles looks for
 security risks as well as bugs, and a corpus with no reachable vulnerability in
 it cannot exercise that half of the work -- and because a security report reads
 differently from a bug report. Nobody attaches a stack trace to an XSS; they
@@ -100,7 +100,7 @@ them rather than four more arithmetic bugs:
 ## Deliberate refusals and non-defects
 
 Five. **These matter more than the fourteen above.** A demo where the tool wins
-every time is a lie, and Credda's whole position is that it declines when it
+every time is a lie, and Achilles's whole position is that it declines when it
 cannot show something. Case 19 is the security-shaped member of the set, and it
 is there for the same reason as the other four: a tool that finds a
 vulnerability in every report that uses the word "injection" is not finding
