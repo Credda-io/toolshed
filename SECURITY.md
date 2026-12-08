@@ -43,7 +43,7 @@ Two kinds count:
   issue for something exploitable. If you would rather not use GitHub, email
   [security@credda.io](mailto:security@credda.io?subject=Security%20disclosure),
   the address published at
-  [credda.io/.well-known/security.txt](https://credda.io/.well-known/security.txt).
+  [achilleshq.ai/.well-known/security.txt](https://achilleshq.ai/.well-known/security.txt).
   Expect acknowledgement within 3 business days and an initial severity call
   within 10. There is no paid bounty programme. The org-wide policy is
   [`achilleshq/.github/SECURITY.md`](https://github.com/achilleshq/.github/blob/main/SECURITY.md).

@@ -12,7 +12,7 @@
   "bugs": {
     "url": "https://github.com/achilleshq/toolshed/issues"
   },
-  "author": "Credda, Inc. (https://credda.io)",
+  "author": "Credda, Inc. (https://achilleshq.ai)",
   "type": "module",
   "engines": {
     "node": ">=20"
