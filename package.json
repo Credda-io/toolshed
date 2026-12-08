@@ -4,13 +4,13 @@
   "private": true,
   "description": "A deliberately defective community tool-lending library: ten seeded bugs, four seeded vulnerabilities, and five reports that should produce nothing. A demo corpus for Achilles.",
   "license": "Apache-2.0",
-  "homepage": "https://github.com/Credda-io/toolshed#readme",
+  "homepage": "https://github.com/achilleshq/toolshed#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Credda-io/toolshed.git"
+    "url": "git+https://github.com/achilleshq/toolshed.git"
   },
   "bugs": {
-    "url": "https://github.com/Credda-io/toolshed/issues"
+    "url": "https://github.com/achilleshq/toolshed/issues"
   },
   "author": "Credda, Inc. (https://credda.io)",
   "type": "module",

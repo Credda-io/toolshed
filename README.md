@@ -186,7 +186,7 @@ quoted as any.
 [`.github/workflows/credda.yml`](.github/workflows/credda.yml) is how the team
 runs the engine against issues filed here during development. It is not an
 install guide, and Achilles is not available to install today. The workflow
-file, the `credda` label it listens for and the `Credda-io/action` reference
+file, the `credda` label it listens for and the `achilleshq/action` reference
 keep the earlier name for compatibility.
 
 The workflow reads its model key from a secret named
