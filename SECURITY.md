@@ -37,7 +37,7 @@ Two kinds count:
   defect we did not intend, and it is welcome -- open a normal issue, since
   nothing here is deployed.
 - A vulnerability in Achilles itself, or in one of the other Achilles
-  repositories (the `Credda-io` organisation on GitHub).
+  repositories (the `achilleshq` organisation on GitHub).
   Use **GitHub's private vulnerability reporting** on the repository concerned:
   the Security tab, then "Report a vulnerability". Please do not open a public
   issue for something exploitable. If you would rather not use GitHub, email
@@ -46,4 +46,4 @@ Two kinds count:
   [credda.io/.well-known/security.txt](https://credda.io/.well-known/security.txt).
   Expect acknowledgement within 3 business days and an initial severity call
   within 10. There is no paid bounty programme. The org-wide policy is
-  [`Credda-io/.github/SECURITY.md`](https://github.com/Credda-io/.github/blob/main/SECURITY.md).
+  [`achilleshq/.github/SECURITY.md`](https://github.com/achilleshq/.github/blob/main/SECURITY.md).

@@ -36,7 +36,7 @@
 #       --description 'Credda reproduces this bug in a sandbox and comments what it established.'
 #
 # ACTION REFERENCE, as of 2026-08-27: the two `uses:` lines below say
-# `Credda-io/action@v1`, and that resolves -- the repository is public and the
+# `achilleshq/action@v1`, and that resolves -- the repository is public and the
 # `v1` tag exists.
 #
 # They previously said `codereefai/codereef-action@v1`, which never resolved:
@@ -71,7 +71,7 @@ jobs:
       # Optional in triage mode. With it, a refusal can say "this repository
       # holds no src/pricing.ts" instead of staying quiet.
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
-      - uses: Credda-io/action@v1
+      - uses: achilleshq/action@v1
         with:
           mode: triage
           # Passed explicitly, not left to the default. This comment said
@@ -91,7 +91,7 @@ jobs:
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
-      - uses: Credda-io/action@v1
+      - uses: achilleshq/action@v1
         with:
           # Passed explicitly, not left to the default. The action re-checks
           # the applied label against this input as defence in depth.
